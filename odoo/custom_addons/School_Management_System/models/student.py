@@ -6,6 +6,7 @@ from odoo.exceptions import ValidationError
 class StudentManagement(models.Model):
     _name = "student.management"
     _description = "Student information"
+    _order = "id desc"
 
     name = fields.Char(string="Name", required=True)
     student_id = fields.Char(string="Student ID", required=True)
